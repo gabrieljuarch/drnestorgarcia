@@ -125,7 +125,7 @@ MEDICO = {
     "url": DOMINIO + "/",
     "image": DOMINIO + "/img/og-image.jpg",
     "logo": DOMINIO + "/apple-touch-icon.png",
-    "telephone": "+52 477 765 3849",
+    "telephone": "+52 477 672 6480",
     "email": "drnestorgarciacirugiaplastica@gmail.com",
     "medicalSpecialty": "PlasticSurgery",
     "address": {
