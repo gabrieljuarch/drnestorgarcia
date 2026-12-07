@@ -8,7 +8,7 @@ RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://drnestorgarciaplastico.com/$1 [L,R=301]
 
 # Enlace corto del cuadro impreso de reseñas → perfil de Google (302 para poder cambiarlo después)
-RewriteRule ^(resena|reseña|resenas|reseñas)/?$ https://share.google/elrcfp2SfIdO59RYx [R=302,L,NE]
+RewriteRule ^(resena|reseña|resenas|reseñas)/?$ https://g.page/r/CWFfMCaJu3aSEAE/review [R=302,L,NE]
 
 # Archivos de trabajo que no deben verse en internet
 RewriteRule ^(_fuente|\.git)(/|$) - [F,L]
